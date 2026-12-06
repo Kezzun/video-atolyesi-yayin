@@ -78,9 +78,21 @@ ls -l ../stories/<ad>/audio/mix.wav   # saati kontrol et (pipe'la gizlenen hata 
 
 ## Render ve teslim
 ```bash
-nohup node render.mjs <ad> > /tmp/render.log 2>&1 &      # 24 fps; 35 sn dikey ≈ 25-45 dk (GPU yok)
+# Tam çözünürlükte ~2,5-4 sn/kare (GPU yok, tek süreç ~1 çekirdek). 2 çekirdek var: İKİ PARÇA paralel render et, sonra birleştir.
+nohup node render.mjs <ad> --from=0 --to=<DUR/2> --name=part1 > /tmp/r1.log 2>&1 &
+nohup node render.mjs <ad> --from=<DUR/2> --to=<DUR> --name=part2 > /tmp/r2.log 2>&1 &     # 42 sn ≈ 35 dk
+printf "file 'part1.mp4'\nfile 'part2.mp4'\n" > out/list.txt && ffmpeg -f concat -safe 0 -i out/list.txt -c copy out/<ad>.mp4
 ffmpeg -i stories/<ad>/out/<ad>.mp4 -c:v libx264 -preset veryfast -crf 20 -pix_fmt yuv420p -movflags +faststart \
   -af "alimiter=limit=0.85:level=false" -c:a aac -b:a 192k stories/<ad>/out/<Ad>.mp4
 ```
 Kontrol: 15 karelik kolaj + bir bant kapanışının 8 ardışık karesi (Read ile), ffprobe süre (≤ 60 sn) ve 1080×1920.
 Sonra: panel asset + `videos/<tarih>-<ad>.mp4` olarak depoya push (yayın adımı bu dosyayı kullanır).
+
+## Işınlanma'dan dersler (ilk dikey silüet, 8 Aralık 2026)
+- AI Studio sesi (Charon) ham hâlde ~1,5 kelime/sn: `bosluk_kes.py ... 1.05` → ~2 kelime/sn; sonra vurgulu yerlere (güç anı,
+  "Sıfır", başlık sorusu, son) numpy ile 0,35-0,8 sn sessizlik eklendi (hook'un nefesi). Sonra hizala.py tekrar.
+- Overlay yazıları altyazı bandından (y ≈ %73 = 1400 px) uzak tut: üst blok 300-480 px, büyük sayı 900-1200 ya da 1630-1750 px.
+- Üs gösterimi: `10^16` değil üst simge karakterleri (`10¹⁶`).
+- SFX'i de sesin altında duckla (`sfx * (1 - .6 * vo_env)`); 'boom' gibi büyük efektleri kelimenin üstüne değil boşluğa koy.
+- Açılış geniş planı: dikeyde insanlar küçük kalıyor; kamera ~7 m, fov ~58, bakış ~2,3 m.
+- Karakter ışık efekti: `mesh.material.opacity` ile kaybolma + additive glow kartı + THREE.Points "veri akışı" iyi çalıştı.
