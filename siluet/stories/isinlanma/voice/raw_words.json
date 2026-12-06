@@ -1,0 +1,380 @@
+{
+ "words": [
+  {
+   "word": "Sabah",
+   "start": 0.0,
+   "end": 0.74
+  },
+  {
+   "word": "sekiz.",
+   "start": 0.74,
+   "end": 1.48
+  },
+  {
+   "word": "İstanbul'da",
+   "start": 2.17,
+   "end": 3.137
+  },
+  {
+   "word": "herkes",
+   "start": 3.137,
+   "end": 3.66
+  },
+  {
+   "word": "trafikte",
+   "start": 3.66,
+   "end": 4.405
+  },
+  {
+   "word": "bekliyor.",
+   "start": 4.405,
+   "end": 5.15
+  },
+  {
+   "word": "Sen",
+   "start": 6.02,
+   "end": 6.273
+  },
+  {
+   "word": "ise",
+   "start": 6.273,
+   "end": 6.713
+  },
+  {
+   "word": "gözlerini",
+   "start": 6.713,
+   "end": 7.528
+  },
+  {
+   "word": "kapatıyorsun...",
+   "start": 7.528,
+   "end": 8.53
+  },
+  {
+   "word": "ve",
+   "start": 9.27,
+   "end": 9.519
+  },
+  {
+   "word": "ofistesin.",
+   "start": 9.519,
+   "end": 10.32
+  },
+  {
+   "word": "Patronun",
+   "start": 11.26,
+   "end": 11.739
+  },
+  {
+   "word": "kahvesini",
+   "start": 11.739,
+   "end": 12.361
+  },
+  {
+   "word": "döküyor.",
+   "start": 12.361,
+   "end": 12.84
+  },
+  {
+   "word": "\"Sen...",
+   "start": 13.67,
+   "end": 13.86
+  },
+  {
+   "word": "ne",
+   "start": 13.86,
+   "end": 14.05
+  },
+  {
+   "word": "zaman",
+   "start": 14.58,
+   "end": 14.93
+  },
+  {
+   "word": "geldin?\"",
+   "start": 14.93,
+   "end": 15.28
+  },
+  {
+   "word": "İstanbul'da",
+   "start": 16.22,
+   "end": 16.976
+  },
+  {
+   "word": "ortalama",
+   "start": 16.976,
+   "end": 17.733
+  },
+  {
+   "word": "bir",
+   "start": 17.733,
+   "end": 17.968
+  },
+  {
+   "word": "sürücü,",
+   "start": 17.968,
+   "end": 18.55
+  },
+  {
+   "word": "trafikte",
+   "start": 18.85,
+   "end": 19.448
+  },
+  {
+   "word": "yılda",
+   "start": 19.448,
+   "end": 19.867
+  },
+  {
+   "word": "yüz",
+   "start": 19.867,
+   "end": 20.107
+  },
+  {
+   "word": "saatten",
+   "start": 20.107,
+   "end": 20.705
+  },
+  {
+   "word": "fazla",
+   "start": 20.705,
+   "end": 21.124
+  },
+  {
+   "word": "kaybediyor.",
+   "start": 21.124,
+   "end": 21.9
+  },
+  {
+   "word": "Senin",
+   "start": 22.56,
+   "end": 22.895
+  },
+  {
+   "word": "için?",
+   "start": 22.895,
+   "end": 23.23
+  },
+  {
+   "word": "Sıfır.",
+   "start": 23.68,
+   "end": 24.17
+  },
+  {
+   "word": "Peki",
+   "start": 25.19,
+   "end": 25.556
+  },
+  {
+   "word": "ya",
+   "start": 25.556,
+   "end": 25.766
+  },
+  {
+   "word": "ışınlanabilseydin?",
+   "start": 25.766,
+   "end": 26.91
+  },
+  {
+   "word": "Ama",
+   "start": 27.75,
+   "end": 28.191
+  },
+  {
+   "word": "bir",
+   "start": 28.191,
+   "end": 28.445
+  },
+  {
+   "word": "sorun",
+   "start": 28.445,
+   "end": 28.886
+  },
+  {
+   "word": "var.",
+   "start": 28.886,
+   "end": 29.14
+  },
+  {
+   "word": "Seni",
+   "start": 29.58,
+   "end": 29.998
+  },
+  {
+   "word": "göndermek",
+   "start": 29.998,
+   "end": 30.593
+  },
+  {
+   "word": "için",
+   "start": 30.593,
+   "end": 31.01
+  },
+  {
+   "word": "vücudundaki",
+   "start": 31.01,
+   "end": 31.961
+  },
+  {
+   "word": "her",
+   "start": 31.961,
+   "end": 32.201
+  },
+  {
+   "word": "hücrenin",
+   "start": 32.201,
+   "end": 32.796
+  },
+  {
+   "word": "bilgisini",
+   "start": 32.796,
+   "end": 33.569
+  },
+  {
+   "word": "yollamak",
+   "start": 33.569,
+   "end": 34.165
+  },
+  {
+   "word": "gerekir.",
+   "start": 34.165,
+   "end": 34.76
+  },
+  {
+   "word": "Fizik",
+   "start": 35.57,
+   "end": 35.853
+  },
+  {
+   "word": "öğrencilerinin",
+   "start": 35.853,
+   "end": 36.619
+  },
+  {
+   "word": "hesabına",
+   "start": 36.619,
+   "end": 37.144
+  },
+  {
+   "word": "göre",
+   "start": 37.144,
+   "end": 37.427
+  },
+  {
+   "word": "bu,",
+   "start": 37.427,
+   "end": 37.59
+  },
+  {
+   "word": "evrenin",
+   "start": 37.83,
+   "end": 38.421
+  },
+  {
+   "word": "yaşının",
+   "start": 38.421,
+   "end": 39.012
+  },
+  {
+   "word": "üç",
+   "start": 39.012,
+   "end": 39.25
+  },
+  {
+   "word": "yüz",
+   "start": 39.25,
+   "end": 39.488
+  },
+  {
+   "word": "elli",
+   "start": 39.488,
+   "end": 39.903
+  },
+  {
+   "word": "bin",
+   "start": 39.903,
+   "end": 40.141
+  },
+  {
+   "word": "katı",
+   "start": 40.141,
+   "end": 40.555
+  },
+  {
+   "word": "sürer.",
+   "start": 40.555,
+   "end": 40.97
+  },
+  {
+   "word": "Yani",
+   "start": 41.89,
+   "end": 42.31
+  },
+  {
+   "word": "yola",
+   "start": 42.71,
+   "end": 43.089
+  },
+  {
+   "word": "çıkarsın...",
+   "start": 43.089,
+   "end": 43.63
+  },
+  {
+   "word": "ama",
+   "start": 44.13,
+   "end": 44.46
+  },
+  {
+   "word": "hiç",
+   "start": 44.88,
+   "end": 45.096
+  },
+  {
+   "word": "varamazsın.",
+   "start": 45.096,
+   "end": 45.79
+  },
+  {
+   "word": "Sen",
+   "start": 46.61,
+   "end": 46.862
+  },
+  {
+   "word": "olsan",
+   "start": 46.862,
+   "end": 47.301
+  },
+  {
+   "word": "bu",
+   "start": 47.301,
+   "end": 47.553
+  },
+  {
+   "word": "gücü",
+   "start": 47.553,
+   "end": 47.992
+  },
+  {
+   "word": "ister",
+   "start": 47.992,
+   "end": 48.431
+  },
+  {
+   "word": "miydin?",
+   "start": 48.431,
+   "end": 48.87
+  },
+  {
+   "word": "Yorumlara",
+   "start": 49.65,
+   "end": 50.222
+  },
+  {
+   "word": "yaz.",
+   "start": 50.222,
+   "end": 50.4
+  }
+ ],
+ "duration": 50.68
+}
