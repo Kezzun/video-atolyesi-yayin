@@ -1,11 +1,12 @@
 # Yumurta stili: üretim rehberi (Video Atölyesi)
 
-Kanalın tek formatı: yumurta kafalı karakterler, 3B dünya, Türkçe seslendirme (kullanıcının AI Studio sesi), tek kelimelik altyazılar.
+Kanalın iki formatından biri (diğeri: `siluet/GUNLUK_AKIS.md`, özel güçler): yumurta kafalı karakterler, 3B dünya, Türkçe seslendirme (kullanıcının AI Studio sesi), tek kelimelik altyazılar.
 Kaynak motor: github.com/kodlaciz/yumurta-stili (MIT, `LICENSE`). Bu klasör onun kopyası + bizim eklerimiz.
 Örnek bizim videomuz: `stories/sadaka-tasi/` (33 sn). Kural kitabı: `SKILL.md`, `STIL_KITABI.md`, `analiz/`.
 
 ## Takvim
-- Yayın: 3 günde bir, İstanbul saatiyle 10:00 (6 Aralık 2026'dan başlayarak: 6, 9, 12, 15 … Aralık).
+- Yayın: 2 günde bir, İstanbul saatiyle 10:00, sırayla yumurta ↔ silüet (7 Aralık 2026 kararı). Yumurta günleri: 6, 10, 14, 18 … Aralık;
+  silüet günleri: 8, 12, 16 … Aralık. Panel işi: `jobs/yumurta-<tarih>`.
 - Yayından 1 gün önce metin kullanıcıya verilir; kullanıcı AI Studio'da seslendirip wav'ı gönderir; video o gün üretilir.
 - Konular: genel bilgi (Türkiye'nin en büyük gölleri/dağları, coğrafya, tarih, bilim) ve İslami bilgiler. Anlatım biçimi değişebilir
   (paradoks hikâye, "en büyük 5/10" listesi, "neden?" sorusu…).
