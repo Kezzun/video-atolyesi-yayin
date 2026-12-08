@@ -1,5 +1,7 @@
 # Yumurta stili: üretim rehberi (Video Atölyesi)
 
+> **İPTAL (8 Aralık 2026):** Yumurta formatı artık üretilmiyor; yerine `kup/` (küp kafa) geldi.
+
 Kanalın iki formatından biri (diğeri: `siluet/GUNLUK_AKIS.md`, özel güçler): yumurta kafalı karakterler, 3B dünya, Türkçe seslendirme (kullanıcının AI Studio sesi), tek kelimelik altyazılar.
 Kaynak motor: github.com/kodlaciz/yumurta-stili (MIT, `LICENSE`). Bu klasör onun kopyası + bizim eklerimiz.
 Örnek bizim videomuz: `stories/sadaka-tasi/` (33 sn). Kural kitabı: `SKILL.md`, `STIL_KITABI.md`, `analiz/`.
